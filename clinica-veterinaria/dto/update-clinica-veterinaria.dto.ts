@@ -1,4 +1,4 @@
-import {  IsString } from 'class-validator';
+import {  IsDate, IsString } from 'class-validator';
 
 export class UpdateClinicaVeterinariaDto {
   @IsString()
@@ -11,8 +11,8 @@ export class UpdateClinicaVeterinariaDto {
     raza: string;
     @IsString()
     color:string;
-    @IsString()
-    fecha_nacimiento: string;
+    @IsDate()
+    fecha_nacimiento: Date;
     @IsString()
     peso_kg: string;
     @IsString()
